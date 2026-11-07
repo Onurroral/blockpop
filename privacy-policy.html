@@ -273,7 +273,7 @@
       </div>
     </div>
     <h1>Gizlilik <span>Politikası</span><br>Privacy Policy</h1>
-    <p class="updated">Son güncelleme / Last updated: May 2026</p>
+    <p class="updated">Son güncelleme / Last updated: November 2026</p>
   </header>
 
   <div class="lang-toggle">
@@ -283,7 +283,6 @@
 
   <!-- TURKISH -->
   <div class="content active" id="content-tr">
-
     <div class="section">
       <div class="section-header">
         <div class="section-num">1</div>
@@ -291,74 +290,105 @@
       </div>
       <p>Bu gizlilik politikası, Nope Games tarafından geliştirilen <strong>BlockPop</strong> mobil uygulaması için geçerlidir. Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.</p>
     </div>
-
     <div class="section">
       <div class="section-header">
         <div class="section-num">2</div>
-        <h2>Toplanan Veriler</h2>
+        <h2>Cihazınızda Saklanan Veriler</h2>
       </div>
-      <p>BlockPop, kişisel veri toplamamaktadır. Uygulama yalnızca şu verileri cihazınızda yerel olarak saklar:</p>
+      <p>Aşağıdaki veriler yalnızca cihazınızda yerel olarak saklanır ve bizim sunucularımıza gönderilmez:</p>
       <ul>
-        <li>En yüksek skor (High Score)</li>
-        <li>Oyun ayarları (ses, animasyon tercihleri)</li>
-        <li>Tema seçimleri</li>
+        <li>Skorlar, istatistikler, günlük giriş serisi ve elmas bakiyesi</li>
+        <li>Oyun ayarları (ses, titreşim, dil, animasyon tercihleri)</li>
+        <li>Tema seçimleri, açılan temalar ve görev ilerlemesi</li>
       </ul>
-      <p>Bu veriler yalnızca cihazınızda saklanır, sunucularımıza aktarılmaz.</p>
+      <p>Uygulamayı silerseniz bu veriler de silinir.</p>
     </div>
-
     <div class="section">
       <div class="section-header">
         <div class="section-num">3</div>
-        <h2>Reklamlar (Google AdMob)</h2>
+        <h2>Liderlik Tablosu</h2>
       </div>
-      <p>Uygulamamız, Google AdMob reklam hizmetini kullanmaktadır. AdMob, reklam kişiselleştirme amacıyla aşağıdaki verileri toplayabilir:</p>
+      <p>Liderlik tablosuna katılmak için oyuncu adı seçersiniz. Bu durumda Firebase Firestore üzerinde şu veriler saklanır ve <strong>diğer oyuncular tarafından görülebilir</strong>:</p>
       <ul>
-        <li>Reklam tanımlayıcıları (IDFA / GAID)</li>
+        <li>Seçtiğiniz oyuncu adı (gerçek adınızı kullanmanız gerekmez, lütfen kullanmayın)</li>
+        <li>Skorunuz, oyun modu ve günlük giriş seriniz</li>
+        <li>Cihazda rastgele üretilen bir oyuncu kimliği (adınız veya telefonunuzla eşleşmez)</li>
+      </ul>
+      <p>Oyuncu adı ilk seçimden sonra değiştirilemez. Hesap veya e-posta bilgisi istemeyiz. Adınızın ve skorunuzun silinmesini istemek için 9. bölüme bakın.</p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">4</div>
+        <h2>Reklamlar ve Rıza (Google AdMob)</h2>
+      </div>
+      <p>Uygulamamız Google AdMob reklam hizmetini kullanmaktadır. AdMob, reklam gösterimi ve kişiselleştirme amacıyla şu verileri toplayabilir:</p>
+      <ul>
+        <li>Reklam tanımlayıcıları (GAID / IDFA)</li>
         <li>Yaklaşık konum bilgisi</li>
         <li>Cihaz bilgileri</li>
         <li>Uygulama içi etkileşim verileri</li>
       </ul>
-      <p>Google'ın gizlilik politikasına ulaşmak için: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve ilgili diğer bölgelerde, ilk açılışta Google'ın rıza (UMP) formu gösterilir. Seçiminizi istediğiniz zaman uygulama ayarlarından veya cihazınızın reklam ayarlarından değiştirebilirsiniz. Ayrıca cihazınızın ayarlarından reklam kimliğinizi sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz.</p>
+      <p>Google'ın gizlilik politikası: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
     </div>
-
-    <div class="section">
-      <div class="section-header">
-        <div class="section-num">4</div>
-        <h2>Üçüncü Taraf Hizmetler</h2>
-      </div>
-      <p>Uygulama aşağıdaki üçüncü taraf hizmetleri kullanmaktadır:</p>
-      <ul>
-        <li><strong>Google AdMob</strong> — Reklam gösterimi</li>
-        <li><strong>Firebase</strong> — Analitik ve performans izleme</li>
-      </ul>
-    </div>
-
     <div class="section">
       <div class="section-header">
         <div class="section-num">5</div>
+        <h2>Satın Almalar (RevenueCat)</h2>
+      </div>
+      <p>Uygulama içi satın almalar (elmas paketleri ve reklamsız geçiş) Google Play üzerinden yapılır. Satın almaları doğrulamak ve geri yüklemek için <strong>RevenueCat</strong> hizmetini kullanırız. RevenueCat, anonim bir kullanıcı kimliği ve satın alma bilgilerinizi (ürün, tarih, durum) işler. Kart veya ödeme bilgilerinizi biz görmeyiz, bunlar Google Play tarafından yönetilir.</p>
+      <p>RevenueCat gizlilik politikası: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">6</div>
+        <h2>Analitik ve Çökme Raporları (Firebase)</h2>
+      </div>
+      <p>Uygulamayı geliştirmek için <strong>Firebase Analytics</strong> ve <strong>Firebase Crashlytics</strong> kullanırız. Bu hizmetler şu verileri toplayabilir:</p>
+      <ul>
+        <li>Uygulama kullanım olayları (örneğin hangi modun oynandığı)</li>
+        <li>Cihaz modeli, işletim sistemi sürümü, dil ve yaklaşık ülke</li>
+        <li>Çökme anında oluşan hata kayıtları</li>
+        <li>Firebase kurulum kimliği (uygulamaya özel rastgele kimlik)</li>
+      </ul>
+      <p>Bu veriler sizi kimliğinizle tanımlamak için kullanılmaz. Firebase gizlilik bilgileri: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">7</div>
+        <h2>Bildirimler</h2>
+      </div>
+      <p>Android 13 ve üzeri sürümlerde uygulama bildirim izni ister. Bildirimler (örneğin günlük ödül hatırlatması) cihazınızda yerel olarak oluşturulur. İzni vermek zorunda değilsiniz, istediğiniz zaman cihaz ayarlarından kapatabilirsiniz.</p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">8</div>
         <h2>Çocukların Gizliliği</h2>
       </div>
       <p>BlockPop, 13 yaş altı çocuklara yönelik değildir. 13 yaş altı kullanıcılardan bilerek kişisel veri toplamıyoruz. Ebeveynler bu konuda endişe duyuyorsa bizimle iletişime geçebilir.</p>
     </div>
-
     <div class="section">
       <div class="section-header">
-        <div class="section-num">6</div>
+        <div class="section-num">9</div>
+        <h2>Verilerinizi Silme ve Haklarınız</h2>
+      </div>
+      <p>Liderlik tablosundaki adınızın ve skorunuzun silinmesini veya verilerinize erişmeyi talep edebilirsiniz. Aşağıdaki e-posta adresine oyuncu adınızı ve yaklaşık skorunuzu yazarak başvurun, makul sürede yanıtlarız. Cihazınızdaki yerel veriler uygulamayı kaldırarak silinir. KVKK ve GDPR kapsamındaki haklarınız saklıdır.</p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">10</div>
         <h2>Politika Değişiklikleri</h2>
       </div>
       <p>Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Değişiklikler bu sayfada yayınlanacaktır. Uygulamayı kullanmaya devam etmeniz, güncel politikayı kabul ettiğiniz anlamına gelir.</p>
     </div>
-
     <div class="contact-card">
       <p>Sorularınız için bizimle iletişime geçin:</p>
       <a href="mailto:contact.nopegames@gmail.com" class="contact-email">contact.nopegames@gmail.com</a>
     </div>
-
   </div>
 
   <!-- ENGLISH -->
   <div class="content" id="content-en">
-
     <div class="section">
       <div class="section-header">
         <div class="section-num">1</div>
@@ -366,69 +396,101 @@
       </div>
       <p>This privacy policy applies to the <strong>BlockPop</strong> mobile application developed by Nope Games. By using the app, you agree to this policy.</p>
     </div>
-
     <div class="section">
       <div class="section-header">
         <div class="section-num">2</div>
-        <h2>Data We Collect</h2>
+        <h2>Data Stored on Your Device</h2>
       </div>
-      <p>BlockPop does not collect personal data. The app only stores the following data locally on your device:</p>
+      <p>The following data is stored locally on your device and is not sent to our servers:</p>
       <ul>
-        <li>High score</li>
-        <li>Game settings (sound, animation preferences)</li>
-        <li>Theme selections</li>
+        <li>Scores, statistics, daily streak and diamond balance</li>
+        <li>Game settings (sound, vibration, language, animation preferences)</li>
+        <li>Theme selections, unlocked themes and mission progress</li>
       </ul>
-      <p>This data is stored only on your device and is never transmitted to our servers.</p>
+      <p>If you uninstall the app, this data is deleted as well.</p>
     </div>
-
     <div class="section">
       <div class="section-header">
         <div class="section-num">3</div>
-        <h2>Advertising (Google AdMob)</h2>
+        <h2>Leaderboard</h2>
       </div>
-      <p>Our app uses Google AdMob advertising services. AdMob may collect the following data for ad personalization:</p>
+      <p>To join the leaderboard you choose a player name. In that case the following data is stored on Firebase Firestore and is <strong>visible to other players</strong>:</p>
       <ul>
-        <li>Advertising identifiers (IDFA / GAID)</li>
+        <li>The player name you choose (you do not need to use your real name, please do not)</li>
+        <li>Your score, game mode and daily streak</li>
+        <li>A random player ID generated on your device (it is not linked to your name or phone)</li>
+      </ul>
+      <p>The player name cannot be changed after the first choice. We do not ask for an account or email address. To have your name and score removed, see section 9.</p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">4</div>
+        <h2>Advertising and Consent (Google AdMob)</h2>
+      </div>
+      <p>Our app uses Google AdMob advertising services. AdMob may collect the following data to serve and personalize ads:</p>
+      <ul>
+        <li>Advertising identifiers (GAID / IDFA)</li>
         <li>Approximate location</li>
         <li>Device information</li>
         <li>In-app interaction data</li>
       </ul>
-      <p>For Google's privacy policy, visit: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      <p>In the European Economic Area, the United Kingdom and other applicable regions, Google's consent form (UMP) is shown on first launch. You can change your choice at any time in the app settings or in your device's ad settings. You can also reset your advertising ID or turn off personalized ads in your device settings.</p>
+      <p>Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
     </div>
-
-    <div class="section">
-      <div class="section-header">
-        <div class="section-num">4</div>
-        <h2>Third-Party Services</h2>
-      </div>
-      <p>The app uses the following third-party services:</p>
-      <ul>
-        <li><strong>Google AdMob</strong> — Ad serving</li>
-        <li><strong>Firebase</strong> — Analytics and performance monitoring</li>
-      </ul>
-    </div>
-
     <div class="section">
       <div class="section-header">
         <div class="section-num">5</div>
+        <h2>Purchases (RevenueCat)</h2>
+      </div>
+      <p>In-app purchases (diamond packs and the ad-free upgrade) are processed by Google Play. We use <strong>RevenueCat</strong> to validate and restore purchases. RevenueCat processes an anonymous user ID and your purchase information (product, date, status). We never see your card or payment details; Google Play handles them.</p>
+      <p>RevenueCat privacy policy: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">6</div>
+        <h2>Analytics and Crash Reports (Firebase)</h2>
+      </div>
+      <p>We use <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to improve the app. These services may collect:</p>
+      <ul>
+        <li>App usage events (for example, which game mode is played)</li>
+        <li>Device model, operating system version, language and approximate country</li>
+        <li>Error logs generated when the app crashes</li>
+        <li>A Firebase installation ID (a random app-specific identifier)</li>
+      </ul>
+      <p>This data is not used to identify you personally. Firebase privacy information: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">7</div>
+        <h2>Notifications</h2>
+      </div>
+      <p>On Android 13 and above, the app asks for notification permission. Notifications (for example, a daily reward reminder) are created locally on your device. You do not have to grant the permission and you can turn it off at any time in your device settings.</p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">8</div>
         <h2>Children's Privacy</h2>
       </div>
       <p>BlockPop is not directed at children under the age of 13. We do not knowingly collect personal data from children under 13. If you are a parent with concerns, please contact us.</p>
     </div>
-
     <div class="section">
       <div class="section-header">
-        <div class="section-num">6</div>
+        <div class="section-num">9</div>
+        <h2>Deleting Your Data and Your Rights</h2>
+      </div>
+      <p>You can request deletion of your leaderboard name and score, or access to your data. Email us at the address below with your player name and your approximate score and we will respond within a reasonable time. Local data on your device is removed by uninstalling the app. Your rights under GDPR and applicable local laws (such as KVKK) are reserved.</p>
+    </div>
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">10</div>
         <h2>Policy Changes</h2>
       </div>
       <p>We may update this privacy policy from time to time. Changes will be posted on this page. Continued use of the app signifies your acceptance of the updated policy.</p>
     </div>
-
     <div class="contact-card">
       <p>For any questions, please contact us:</p>
       <a href="mailto:contact.nopegames@gmail.com" class="contact-email">contact.nopegames@gmail.com</a>
     </div>
-
   </div>
 
   <footer>
